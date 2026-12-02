@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: true
+
+# pptxgenjs@4.0.1（最新）が image-size ^1 に固定しているため。pptxgenjs の dist は image-size を呼んでいない
+overrides:
+  image-size: ^2.0.3
